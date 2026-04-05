@@ -1,0 +1,48 @@
+====================================================================
+ACUERDO DE LICENCIA DE USUARIO FINAL (EULA) - TELÉGRAFO VIRTUAL
+====================================================================
+
+Copyright (c) 2026 Roddy Ignacio Bello Ingram (RibiYT). 
+Todos los derechos reservados.
+
+Al descargar, instalar o utilizar "Telégrafo Virtual", aceptas 
+quedar vinculado por los términos de este acuerdo. Si no estás de 
+acuerdo con estos términos, no utilices el software.
+
+1. OTORGAMIENTO DE LICENCIA
+RibiYT te otorga una licencia personal, no exclusiva, 
+intransferible y limitada para instalar y utilizar una (1) copia 
+de "Telégrafo Virtual" para tu uso personal y no comercial. Esta 
+licencia no te otorga la propiedad del software, sino el derecho 
+a utilizarlo.
+
+2. RESTRICCIONES
+El usuario acepta que NO tiene permitido:
+a) Vender, revender, alquilar, arrendar o sublicenciar el software.
+b) Distribuir copias del ejecutable (.exe), la carpeta de assets, 
+   o subir el software a foros públicos, redes P2P o sitios web.
+c) Modificar, descompilar, aplicar ingeniería inversa o intentar 
+   extraer el código fuente del programa.
+d) Extraer o reutilizar los recursos gráficos, de audio o la 
+   interfaz de usuario para crear otros proyectos comerciales o 
+   derivados.
+
+3. DERECHOS DE PROPIEDAD INTELECTUAL
+El título, los derechos de propiedad y los derechos de propiedad 
+intelectual de "Telégrafo Virtual" (incluyendo, entre otros, el 
+código, los gráficos, el sonido y la interfaz) pertenecen 
+exclusivamente a Roddy Ignacio Bello Ingram (RibiYT). El 
+software está protegido por las leyes de derechos de autor y los 
+tratados internacionales (Convenio de Berna).
+
+4. EXENCIÓN DE GARANTÍAS Y RESPONSABILIDAD
+Este software se proporciona "tal cual" (as is), sin garantía de 
+ningún tipo, expresa o implícita. En ningún caso el autor será 
+responsable por reclamos, daños, pérdida de datos u otras 
+responsabilidades que surjan del uso o la incapacidad de usar 
+este programa. 
+
+====================================================================
+Desarrollado por: RibiYT
+Contacto / Soporte: roddyignacio1@gmail.com
+====================================================================
